@@ -132,3 +132,9 @@ v Classroom 50) a výsledek najdete ve Feedback PR ve vašem repozitáři —
 u každého požadavku uvidíte, jestli prošel, a pokud ne, nápovědu, co doplnit.
 Automatická kontrola je pomocná zpětná vazba, ne jediná — porovnání
 s **Očekávaným výstupem** dělejte vždy sami jako první krok.
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
